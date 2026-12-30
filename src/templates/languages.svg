@@ -9,9 +9,9 @@ svg {
 #background {
   width: calc(100% - 10px);
   height: calc(100% - 10px);
-  fill: white;
-  stroke: rgb(225, 228, 232);
-  stroke-width: 1px;
+  fill: #0d1117;
+  stroke: #30363d;
+  stroke-width: 0.5px;
   rx: 6px;
   ry: 6px;
 }
@@ -32,8 +32,8 @@ h2 {
   line-height: 24px;
   font-size: 16px;
   font-weight: 600;
-  color: rgb(36, 41, 46);
-  fill: rgb(36, 41, 46);
+  color: #c9d1d9;
+  fill: #c9d1d9;
 }
 
 #gh-dark-mode-only:target h2 {
@@ -71,7 +71,8 @@ div.ellipsis {
 }
 
 .octicon {
-  fill: rgb(88, 96, 105);
+  color: #8b949e;
+  fill: #8b949e;
   margin-right: 0.5ch;
   vertical-align: top;
 }
@@ -85,7 +86,7 @@ div.ellipsis {
   display: flex;
   height: 8px;
   overflow: hidden;
-  background-color: rgb(225, 228, 232);
+  background-color: rgba(110, 118, 129, 0.4);
   border-radius: 6px;
   outline: 1px solid transparent;
   margin-bottom: 1em;
@@ -96,7 +97,7 @@ div.ellipsis {
 }
 
 .progress-item {
-  outline: 2px solid rgb(225, 228, 232);
+  outline: 2px solid #393f47;
   border-collapse: collapse;
 }
 
@@ -107,7 +108,7 @@ div.ellipsis {
 .lang {
   font-weight: 600;
   margin-right: 4px;
-  color: rgb(36, 41, 46);
+  color: #c9d1d9;
 }
 
 #gh-dark-mode-only:target .lang {
@@ -115,7 +116,7 @@ div.ellipsis {
 }
 
 .percent {
-  color: rgb(88, 96, 105)
+  color: #8b949e;
 }
 
 #gh-dark-mode-only:target .percent {
@@ -125,25 +126,4 @@ div.ellipsis {
 <g>
 <rect x="5" y="5" id="background" />
 <g>
-<foreignObject x="21" y="17" width="318" height="176">
-<div xmlns="http://www.w3.org/1999/xhtml" class="ellipsis">
 
-<h2>Languages Used (By File Size)</h2>
-
-<div>
-<span class="progress">
-{{ progress }}
-</span>
-</div>
-
-<ul>
-
-{{ lang_list }}
-
-</ul>
-
-</div>
-</foreignObject>
-</g>
-</g>
-</svg>
